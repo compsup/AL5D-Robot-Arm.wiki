@@ -4,4 +4,4 @@ To get started using this project you need a [AL5D-Robot-Arm by Lynxmotion](http
 - Pin 13 to RX
 - Pin 12 to TX
 
-After this you should be ready to program the Arduino with either some of our example code or your own.
+After this you should be ready to program the Arduino with either some of our [example](https://github.com/compsup/AL5D-Robot-Arm/tree/main/Examples) code, or your own.
